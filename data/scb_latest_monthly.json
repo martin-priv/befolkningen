@@ -3,7 +3,7 @@
   "tableName": "Folkmängden per månad efter region, ålder och kön",
   "source": "Statistiska centralbyrån (SCB) PxWebApi v2",
   "scbUpdated": "2026-11-11T07:00:00Z",
-  "fetchedAt": "2026-11-16T14:32:50.055201+00:00",
+  "fetchedAt": "2026-11-23T17:08:36.936542+00:00",
   "latestMonth": {
     "code": "2026M09",
     "year": 2026,
@@ -20,8 +20,8 @@
     "personsPerDay": 46.75
   },
   "estimatedAtFetch": {
-    "timestamp": "2026-11-16T14:32:50.055201+00:00",
-    "population": 10623904
+    "timestamp": "2026-11-23T17:08:36.936542+00:00",
+    "population": 10624236
   },
   "monthlySeries": {
     "2025M01": 10588020,
